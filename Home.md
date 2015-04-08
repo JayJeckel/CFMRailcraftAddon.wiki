@@ -2,8 +2,8 @@ Welcome to the CFMRailcraftAddon wiki!
 ----
 
 #### Mod Links
-* [Homepage]()
-* [Wiki]()
+* [Homepage](http://minecraft.jeckelland.site88.net/mods/CFMRailcraftAddon/)
+* [Wiki](http://minecraft.jeckelland.site88.net/wiki/cfmrailcraftaddon/home)
 * [GitHub](https://github.com/JayJeckel/CFMRailcraftAddon)
 
 #### Required Dependency Links
