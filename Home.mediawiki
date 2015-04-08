@@ -1,6 +1,6 @@
 Welcome to the CFMRailcraftAddon wiki!
 
-### Links
+== Links ==
 ----
 
 * [Mr Crayfish's Furniture Mod](http://www.mrcrayfish.com/furniture.php)
@@ -10,3 +10,11 @@ Welcome to the CFMRailcraftAddon wiki!
 * [Homepage](https://www.google.com/)
 * [Wiki](https://www.google.com/)
 * [GitHub](https://www.google.com/)
+
+* [http://www.mrcrayfish.com/furniture.php Mr Crayfish's Furniture Mod]
+* [http://www.railcraft.info/ Railcraft]
+
+
+* [https://www.google.com/ Homepage]
+* [https://www.google.com/ Wiki]
+* [https://www.google.com/ GitHub]
